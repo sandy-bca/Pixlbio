@@ -1,0 +1,45 @@
+.scroll-text-section {
+  height: 120vh;
+  background: #f9f8fa;
+  padding: 160px 80px;
+  color: rgb(18, 10, 10);
+
+  --p: 0;
+}
+
+/* About Platform */
+.eyebrow {
+  font-size: 14px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+
+  opacity: var(--p);
+  transform: translateY(calc(30px - var(--p) * 30px));
+}
+
+/* Heading */
+.headline {
+  margin-top: 20px;
+  max-width: 900px;
+  font-size: 56px;
+  line-height: 1.1;
+
+  opacity: var(--p);
+  transform: translateY(calc(70px - var(--p) * 70px));
+}
+
+/* Paragraph */
+.description {
+  margin-top: 28px;
+  max-width: 720px;
+  font-size: 18px;
+  line-height: 1.6;
+
+  opacity: var(--p);
+  transform: translateY(calc(90px - var(--p) * 90px));
+}
+
+
+
+
+

@@ -1,0 +1,122 @@
+.partner-benefits-section {
+    background-color: #0b0211;
+    padding: 100px 40px 0;
+    /* Remove bottom padding to merge with next section */
+    color: white;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+    z-index: 20;
+    /* Ensure it covers everything above it */
+}
+
+.partner-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    justify-content: space-between;
+}
+
+.partner-left {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.partner-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ec4899;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.partner-label .dot {
+    width: 6px;
+    height: 6px;
+    background: #ec4899;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #501934;
+    /* Dark ring */
+}
+
+.partner-headline {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.pink-text {
+    color: #ec4899;
+}
+
+.partner-desc {
+    color: #9ca3af;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+.partner-right {
+    flex: 1;
+    min-width: 300px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.benefit-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.benefit-icon-box {
+    width: 50px;
+    height: 50px;
+    background: rgba(236, 72, 153, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.benefit-icon {
+    font-size: 1.5rem;
+}
+
+.benefit-text {
+    padding-top: 5px;
+}
+
+.benefit-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.benefit-desc {
+    font-size: 0.95rem;
+    color: #9ca3af;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .partner-headline {
+        font-size: 2.5rem;
+    }
+
+    .partner-container {
+        flex-direction: column;
+    }
+}

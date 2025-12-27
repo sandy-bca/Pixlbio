@@ -1,0 +1,107 @@
+.services-page {
+    background-color: #05010a;
+    min-height: 100vh;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    padding-top: 100px;
+}
+
+.services-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(180deg, #180320 0%, #05010a 100%);
+}
+
+.services-title {
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.services-highlight {
+    color: #a855f7;
+    /* Purple accent */
+}
+
+.services-subtitle {
+    font-size: 1.25rem;
+    color: #9ca3af;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.services-grid-container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.service-box {
+    background: #0f0418;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(168, 85, 247, 0.1);
+    transition: all 0.3s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    border-color: #a855f7;
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.15);
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.service-box h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.service-box p {
+    color: #9ca3af;
+    line-height: 1.5;
+}
+
+.services-cta-banner {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(90deg, #05010a, #1a0524, #05010a);
+}
+
+.services-cta-banner h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.services-btn {
+    background: #a855f7;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.services-btn:hover {
+    background: #9333ea;
+}
+
+.services-footer {
+    text-align: center;
+    padding: 40px;
+    color: #6b7280;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}

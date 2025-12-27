@@ -1,0 +1,140 @@
+.card-slider-container {
+    width: 100%;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card-slider-track {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 30px 20px 60px 20px;
+    /* More bottom padding for shadow/hover space */
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+
+    /* Hide scrollbar */
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.card-slide {
+    flex: 0 0 320px;
+    /* Slightly wider */
+    scroll-snap-align: start;
+    background: #fff5f8;
+    /* Very subtle pinkish white */
+    border-radius: 24px;
+    padding: 40px 30px;
+    box-shadow: 0 4px 6px rgba(236, 72, 153, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+.card-slide:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(236, 72, 153, 0.15);
+    /* Pink shadow on hover */
+    background: #fff;
+}
+
+.card-icon-wrapper {
+    width: 100%;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.card-icon-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.card-text {
+    width: 100%;
+    text-align: left;
+}
+
+.card-step-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #000;
+    margin: 0 0 12px 0;
+}
+
+.step-label {
+    color: #a1a1aa;
+    /* Light gray for 'Step 1' */
+    font-weight: 600;
+}
+
+.step-name {
+    color: #000;
+}
+
+.card-description {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #52525b;
+    /* Zinc-600 */
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Navigation Buttons */
+.slider-nav-buttons {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.nav-btn {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: none;
+    background-color: #f3f4f6;
+    /* Gray-100 */
+    color: #4b5563;
+    /* Gray-600 */
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: #e5e7eb;
+    /* Gray-200 */
+    transform: scale(1.05);
+}
+
+.nav-btn:active {
+    transform: scale(0.95);
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .card-slide {
+        flex: 0 0 85vw;
+    }
+}

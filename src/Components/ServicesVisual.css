@@ -1,0 +1,26 @@
+.services-visual-section {
+    padding: 0 20px 100px;
+    /* Padding bottom for spacing */
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    /* Sticky Effect: Stays fixed so cards slide over it */
+    position: sticky;
+    top: 50px;
+    z-index: 1;
+}
+
+.services-visual-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.services-visual-img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+    /* Optional: adds softness matching the theme */
+}

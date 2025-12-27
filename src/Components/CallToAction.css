@@ -1,0 +1,99 @@
+.cta-section {
+    background-color: #0b0211;
+    /* Match PartnerBenefits background exactly */
+    padding: 60px 20px 0;
+    /* Added light top padding for separation */
+    color: white;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    z-index: 20;
+    /* Match PartnerBenefits so they move as one layer */
+    /* Hide bottom of image if needed */
+}
+
+.cta-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Center the text now */
+    text-align: center;
+    /* Center text alignment */
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.cta-content {
+    flex: 1;
+    min-width: 300px;
+}
+
+.cta-headline {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    background-color: #d946ef;
+    /* Fuchsia-500 */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(217, 70, 239, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(217, 70, 239, 0.6);
+}
+
+.cta-image-wrapper {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    /* Fixed height to control cropping */
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-person-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 80% 20%;
+    /* Shift focus to the person */
+    transform: scale(1.3);
+    /* Zoom in to exclude screenshot text */
+    transform-origin: 80% 20%;
+    /* Zoom towards the person */
+    /* mask-image: linear-gradient(to bottom, black 80%, transparent 100%); Optional */
+}
+
+@media (max-width: 900px) {
+    .cta-headline {
+        font-size: 3rem;
+    }
+
+    .cta-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-image-wrapper {
+        width: 100%;
+        height: 400px;
+    }
+}

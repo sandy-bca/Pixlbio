@@ -1,0 +1,111 @@
+.banner_video {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* globe layer */
+.banner_video::after {
+    content: "";
+    background: url("../Assests/globe.gif") no-repeat;
+    background-size: 100%;
+    width: 100%;
+    height: 130vh;
+    position: absolute;
+    top: -90px;
+    right: -25%;
+    z-index: 1;
+    filter: contrast(130%);
+    transform: translate(var(--x, 0px), var(--y, 0px));
+    transition: transform 0.1s linear;
+}
+
+/* bg */
+.banner_video .section-home-hero-bg {
+    background-color: #000;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+/* overlay */
+.banner_video .hero-video-filter-overlay-screen {
+    z-index: 2;
+    opacity: 0.09;
+    mix-blend-mode: screen;
+    background-image: linear-gradient(135deg, #9d3dffd9, #ff1faed9);
+    position: absolute;
+    inset: 0;
+}
+
+/* color layer */
+.banner_video .hero-video-filter-color {
+    z-index: 3;
+    mix-blend-mode: color;
+    background-image: linear-gradient(143deg, #9d3dff 41%, #ff1fae 97%);
+    position: absolute;
+    inset: 0;
+}
+
+/* gradient */
+.banner_video .hero-video-filter-grad {
+    z-index: 4;
+    opacity: 0.3;
+    background-image: linear-gradient(transparent 30%, #030712 95%);
+    position: absolute;
+    inset: 0;
+    animation: label_animation 0.6s ease-in-out;
+}
+
+/* labels */
+.label_sec label {
+    background-color: #ccc;
+    border-radius: 50px;
+    padding: 5px 10px;
+    font-size: 14px;
+    position: absolute;
+    z-index: 5;
+    animation: label_animation 5s ease-in-out infinite;
+    will-change: transform, filter;
+    transform: translate(var(--lx, 0px), var(--ly, 0px)) scale(var(--scale, 1));
+}
+
+.label_sec label:nth-child(1) {
+    left: 30px;
+    top: 30px;
+}
+
+.label_sec label:nth-child(2) {
+    left: 60px;
+    top: 60px;
+}
+
+.label_sec label:nth-child(3) {
+    left: 90px;
+    top: 90px;
+}
+
+.label_sec label:nth-child(4) {
+    left: 120px;
+    top: 120px;
+}
+
+/* animation */
+@keyframes label_animation {
+    0% {
+        filter: blur(0);
+        --scale: 0;
+    }
+
+    50% {
+        filter: blur(8px);
+        --scale: 1.15;
+    }
+
+    100% {
+        filter: blur(0);
+        --scale: 0;
+    }
+}

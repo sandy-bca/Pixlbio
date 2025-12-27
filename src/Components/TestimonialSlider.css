@@ -1,0 +1,123 @@
+.testimonial-slider-container {
+    width: 100%;
+    max-width: 1250px;
+    /* Bigger container */
+    overflow: hidden;
+    /* Hide other slides */
+    position: relative;
+    padding: 20px;
+}
+
+.testimonial-track {
+    display: flex;
+    transition: transform 0.8s ease-in-out;
+    /* Smooth slide */
+    width: 100%;
+}
+
+.testimonial-slide {
+    min-width: 100%;
+    /* Take full width of container */
+    display: flex;
+    justify-content: center;
+    padding: 0 10px;
+}
+
+.testimonial-card {
+    background: white;
+    border-radius: 24px;
+    padding: 70px 50px;
+    /* Even BIGGER padding */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    position: relative;
+    color: #18181b;
+    width: 100%;
+    min-height: 480px;
+    /* FIXED height for uniformity */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: scale(0.95);
+    /* Zoom-out */
+}
+
+.testimonial-quote {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.35rem;
+    /* Larger font */
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.purple-text {
+    color: #a855f7;
+    /* Purple-500 matching brand */
+    font-weight: 600;
+}
+
+.testimonial-author-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.author-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #f3f4f6;
+}
+
+.author-info {
+    text-align: left;
+}
+
+.author-name {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 0;
+}
+
+.author-role {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Dots */
+.slider-dots {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #d1d5db;
+    /* Gray-300 */
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: #ec4899;
+    /* Pink-500 */
+    width: 12px;
+    /* Slight scale up */
+    height: 12px;
+}
